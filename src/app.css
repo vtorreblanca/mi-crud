@@ -77,3 +77,33 @@
   border-radius: 6px;
   cursor: pointer;
 }
+
+.total {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.search {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.item span {
+  cursor: pointer;
+}
+
+.delete-all-btn {
+  width: 100%;
+  padding: 10px;
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+}
