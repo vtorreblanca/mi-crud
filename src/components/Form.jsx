@@ -14,22 +14,25 @@ function Form({ addOrUpdateItem, itemToEdit }) {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    if (!inputValue.trim()) return;
+    // Validación
+    if (!inputValue.trim()) {
+      alert("Debes ingresar un texto.");
+      return;
+    }
 
     addOrUpdateItem(inputValue);
     setInputValue("");
   };
 
   return (
-    <form className="form" onSubmit={handleSubmit}>
+    <form onSubmit={handleSubmit}>
       <input
-        className="input"
         type="text"
         value={inputValue}
         onChange={(e) => setInputValue(e.target.value)}
       />
 
-      <button className="btn" type="submit">
+      <button type="submit">
         {itemToEdit ? "Actualizar" : "Agregar"}
       </button>
     </form>
